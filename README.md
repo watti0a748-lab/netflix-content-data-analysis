@@ -39,7 +39,7 @@ netflix-content-data-analysis/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/netflix-content-data-analysis.git
+git clone https://github.com/watti0a748-lab/netflix-content-data-analysis.git
 ```
 
 Install dependencies:
