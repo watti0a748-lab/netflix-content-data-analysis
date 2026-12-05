@@ -66,4 +66,4 @@ Open `Netflix_Content_Analysis.ipynb` using Jupyter Notebook or Google Colab and
 The project uses exploratory data analysis and visualizations to identify patterns in Netflix's content library and understand its distribution across different categories.
 
 ## Author
-Agnes Watti
+Watti
